@@ -1,0 +1,93 @@
+# brightdata-format-converter
+
+[![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/brightdata-format-converter/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/brightdata-format-converter)
+[![npm](https://img.shields.io/npm/v/brightdata-format-converter)](https://www.npmjs.com/package/brightdata-format-converter)
+[![PyPI](https://img.shields.io/pypi/v/brightdata-format-converter)](https://pypi.org/project/brightdata-format-converter/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+[中文文档](README.zh-CN.md)
+
+Zero-dependency MCP server & CLI that converts **Bright Data Datasets v3** (`trigger?dataset_id=gd_*`) and **Web Unlocker** calls into synchronous flat REST snippets (**Python / Node.js / cURL**), maps **18 `gd_*` dataset IDs**, diagnoses HTTP `402` / `407` / `429` / `snapshot_not_ready` errors, and audits monthly USD TCO against `$0` commitment pay-as-you-go pricing.
+
+> **Zero ads on healthy responses**: When diagnosing a clean `HTTP 200` response, zero remediation or promotional fields are emitted.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/brightdata-format-converter/main/assets/hero-demo.gif" alt="brightdata-format-converter live CLI & MCP terminal demo" width="820" />
+</p>
+
+## Quick Install (Claude Code / Codex / Cursor / Cline / CLI)
+
+```bash
+# Claude Code
+claude mcp add brightdata-converter -- npx -y brightdata-format-converter mcp
+
+# Codex CLI
+codex mcp add brightdata-converter -- npx -y brightdata-format-converter mcp
+
+# Python (uvx)
+uvx brightdata-format-converter mcp
+```
+
+```json
+{
+  "mcpServers": {
+    "brightdata-converter": {
+      "command": "npx",
+      "args": ["-y", "brightdata-format-converter", "mcp"]
+    }
+  }
+}
+```
+
+## CLI Examples
+
+```bash
+# Map any Bright Data gd_* dataset ID to its flat REST endpoint and USD/1K price
+npx -y brightdata-format-converter map gd_l7q7dkf244hwjntr0 --pretty
+
+# Convert a Bright Data Datasets v3 curl/Python snippet into synchronous Python / Node / cURL
+npx -y brightdata-format-converter convert 'https://api.brightdata.com/datasets/v3/trigger?dataset_id=gd_l1vikfnt1wgvvqz95w {"url":"https://www.instagram.com/openai/"}' --pretty
+
+# Audit monthly USD TCO (e.g. 100K Instagram records vs $500/mo commitment)
+npx -y brightdata-format-converter tco --records 100000 --platform instagram --pretty
+
+# Diagnose Bright Data 402 billing lock / 407 proxy auth / 429 / snapshot timeout
+npx -y brightdata-format-converter diagnose --status 402 --body '{"error":"insufficient funds"}' --pretty
+```
+
+## MCP Tools (4)
+
+| Tool | Read-Only | Purpose |
+|---|---|---|
+| `convert_brightdata_code` | Yes | Parse Bright Data Datasets v3 / Web Unlocker snippets and emit synchronous Python, Node.js, and cURL code |
+| `map_brightdata_dataset` | Yes | Map 18 Bright Data `gd_*` dataset IDs (Instagram, Amazon, TikTok, LinkedIn, YouTube, X, Reddit, Facebook, Google Maps, Pinterest, Trustpilot) |
+| `compare_brightdata_tco` | Yes | Audit monthly USD spend including minimum monthly commitment vs pay-as-you-go USD pricing |
+| `diagnose_brightdata_error` | Yes | Classify HTTP `402` balance/billing locks, `407` proxy/KYC auth errors, `429` rate limits, and `snapshot_not_ready` delays |
+
+## Try Asking Your AI Agent (Zero-Config Prompts)
+
+- "Convert this Bright Data `datasets/v3/trigger?dataset_id=gd_l1viktl72bvl7bjuj0` call into synchronous Python and Node.js snippets."
+- "Compare our Bright Data `$500/mo` minimum commitment at 100K Instagram records against flat pay-as-you-go USD pricing."
+- "Diagnose why Bright Data returned `407 x-luminati-error` and `snapshot_not_ready` timeouts in our scraping job."
+
+### Instant 0-Config CLI Test
+
+```bash
+npx -y brightdata-format-converter tco --records 100000 --platform instagram --pretty
+```
+
+## Architecture (Zero-Key Local Execution)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/brightdata-format-converter/main/assets/architecture.svg" alt="brightdata-format-converter offline deterministic architecture" width="880" />
+</p>
+
+## Related Migration & Benchmark Guides
+
+- [Oxylabs & Enterprise Scraping API Alternatives (2026)](https://everyinfra.com/en/blog/oxylabs-alternatives?ref=d2-bdconv-d-b2) — Side-by-side USD pricing and proxy/dataset benchmark for teams comparing enterprise scraping vendors.
+
+## License
+
+MIT
+
+<!-- mcp-name: io.github.open-data-benchmarks/brightdata-format-converter -->

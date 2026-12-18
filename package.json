@@ -1,0 +1,60 @@
+{
+  "name": "brightdata-format-converter",
+  "version": "0.1.1",
+  "mcpName": "io.github.open-data-benchmarks/brightdata-format-converter",
+  "description": "Zero-dependency MCP server & CLI that converts Bright Data Datasets v3 & Web Unlocker calls, maps 18+ gd_* dataset IDs, audits monthly USD TCO & emits Python/Node/cURL code.",
+  "type": "module",
+  "main": "src/converter.js",
+  "bin": {
+    "brightdata-format-converter": "bin/brightdata-format-converter.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "Dockerfile",
+    "glama.json",
+    "LICENSE",
+    "README.md",
+    "README.zh-CN.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "modelcontextprotocol",
+    "brightdata",
+    "bright-data",
+    "bright-data-alternative",
+    "bright-data-pricing",
+    "web-unlocker",
+    "scraping-browser",
+    "dataset-converter",
+    "tco-calculator",
+    "web-scraping",
+    "social-api",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "ai-agents",
+    "cli",
+    "nodejs",
+    "python"
+  ],
+  "author": "Open Data Benchmarks <datasets@open-data-benchmarks.org>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/open-data-benchmarks/brightdata-format-converter.git"
+  },
+  "homepage": "https://github.com/open-data-benchmarks/brightdata-format-converter",
+  "bugs": {
+    "url": "https://github.com/open-data-benchmarks/brightdata-format-converter/issues"
+  }
+}

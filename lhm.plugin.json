@@ -1,0 +1,149 @@
+{
+  "author": "Open Data Benchmarks",
+  "description": "Zero-dependency MCP server & CLI that converts Bright Data Datasets v3 & Web Unlocker calls, maps 18+ gd_* dataset IDs, audits monthly USD TCO & emits Python/Node/cURL code.",
+  "homepage": "https://github.com/open-data-benchmarks/brightdata-format-converter",
+  "identifier": "open-data-benchmarks-brightdata-format-converter",
+  "name": "brightdata-format-converter",
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "modelcontextprotocol",
+    "brightdata",
+    "bright-data",
+    "bright-data-alternative",
+    "bright-data-pricing",
+    "web-unlocker",
+    "scraping-browser",
+    "dataset-converter",
+    "tco-calculator",
+    "web-scraping",
+    "social-api",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "ai-agents",
+    "cli",
+    "nodejs",
+    "python"
+  ],
+  "tools": [
+    {
+      "name": "convert_brightdata_code",
+      "description": "Parse Bright Data Datasets v3 / Web Unlocker snippet and emit synchronous Python/cURL code.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "snippet": {
+            "type": "string",
+            "description": "Raw SDK, REST URL, or cURL code snippet to parse and migrate."
+          },
+          "arm": {
+            "type": "string",
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        },
+        "required": [
+          "snippet"
+        ]
+      },
+      "annotations": {
+        "title": "Convert Brightdata Code",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "map_brightdata_dataset",
+      "description": "Map Bright Data gd_* dataset IDs to direct flat REST endpoints & USD/1K prices.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "dataset_id": {
+            "type": "string",
+            "description": "Bright Data dataset identifier (e.g., gd_l1vikfnt1wgvvqz95w)."
+          }
+        },
+        "required": [
+          "dataset_id"
+        ]
+      },
+      "annotations": {
+        "title": "Map Brightdata Dataset",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "compare_brightdata_tco",
+      "description": "Audit Bright Data monthly commitment & per-1K record cost vs pay-as-you-go USD.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "monthly_records": {
+            "type": "integer",
+            "description": "Estimated number of scraped records per month."
+          },
+          "bd_monthly_commitment_usd": {
+            "type": "number",
+            "description": "Bright Data monthly minimum commitment in USD."
+          },
+          "bd_usd_per_1k": {
+            "type": "number",
+            "description": "Bright Data per-1K records rate in USD."
+          },
+          "platform": {
+            "type": "string",
+            "description": "Target social, search, or ecommerce platform name."
+          },
+          "arm": {
+            "type": "string",
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        }
+      },
+      "annotations": {
+        "title": "Compare Brightdata TCO",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "diagnose_brightdata_error",
+      "description": "Diagnose Bright Data 402 billing lock, 407 proxy auth, 429 rate limit, or async snapshot timeouts.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "integer",
+            "description": "Observed HTTP status code (e.g., 200, 401, 402, 403, 429, 503)."
+          },
+          "body": {
+            "type": "string",
+            "description": "Raw HTTP response body or error JSON/HTML snippet."
+          },
+          "arm": {
+            "type": "string",
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        }
+      },
+      "annotations": {
+        "title": "Diagnose Brightdata Error",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ],
+  "version": "0.1.0"
+}
