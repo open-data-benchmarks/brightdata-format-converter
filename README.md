@@ -6,7 +6,7 @@
 [![CI](https://github.com/open-data-benchmarks/brightdata-format-converter/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/brightdata-format-converter/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
+**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
 
 Zero-dependency MCP server & CLI that converts **Bright Data Datasets v3** (`trigger?dataset_id=gd_*`) and **Web Unlocker** calls into synchronous flat REST snippets (**Python / Node.js / cURL**), maps **18 `gd_*` dataset IDs**, diagnoses HTTP `402` / `407` / `429` / `snapshot_not_ready` errors, and audits monthly USD TCO against `$0` commitment pay-as-you-go pricing.
 
