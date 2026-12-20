@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · **日本語** · [Русский](./README.ru.md) · [Español](./README.es.md)
 
+
+<!-- direct-app-cta -->
+> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-bdconv-ja-b1)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`） · [APIドキュメント](https://everyinfra.com/en/docs?ref=d2-bdconv-ja-b1)
+
 > **Bright Data Datasets v3 (`gd_*`) & Web Unlocker 移行＆月額 USD コスト監査（最大 -88.9%）MCP & CLI**
 
 **Bright Data Datasets v3**（18 種以上の `gd_*` データセット ID）および **Web Unlocker** の呼び出しを、月額最低利用額 `$0` の同期 Python / Node.js / cURL コードへオフライン変換。月額 `$500` コミットメントとの USD 差額（月 10 万件で **-88.9%**）を可視化します。

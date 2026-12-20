@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · **Русский** · [Español](./README.es.md)
 
+
+<!-- direct-app-cta -->
+> **Получить API-ключ в 1 клик (`$0/мес`, ошибки `$0`, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-bdconv-ru-b1)** · Или бесплатная песочница без регистрации (**30 вызовов / 5 US cents**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/en/docs?ref=d2-bdconv-ru-b1)
+
 > **Конвертер Bright Data Datasets v3 (`gd_*`) и Web Unlocker + аудит USD TCO (-88.9%) — MCP и CLI**
 
 Локально переводит вызовы **Bright Data Datasets v3** (18+ `gd_*` датасетов: LinkedIn, Amazon, Instagram, TikTok) и **Web Unlocker** в синхронный код Python, Node.js и cURL без минимального платежа `$500/мес` (экономия до **-88.9%** на 100K запросов/мес).
