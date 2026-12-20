@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · **Español**
 
+
+<!-- direct-app-cta -->
+> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas fallidas `$0`, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-bdconv-es-b1)** · O prueba sin registro con **30 llamadas / 5 US cents** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/en/docs?ref=d2-bdconv-es-b1)
+
 > **Conversor de Bright Data Datasets v3 (`gd_*`) y Web Unlocker + auditor TCO USD (-88.9%) — MCP y CLI**
 
 Convierte llamadas de **Bright Data Datasets v3** (más de 18 IDs `gd_*`: LinkedIn, Amazon, Instagram, TikTok) y **Web Unlocker** a código síncrono Python, Node.js y cURL sin mínimo mensual de `$500/mes` (ahorro típico de **-88.9%** en 100K llamadas/mes).
