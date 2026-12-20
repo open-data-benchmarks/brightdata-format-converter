@@ -1,0 +1,16 @@
+{
+  "name": "brightdata-format-converter",
+  "version": "0.1.1",
+  "description": "Zero-dependency MCP server & CLI that converts Bright Data Datasets v3 & Web Unlocker calls, maps 18+ gd_* dataset IDs, audits monthly USD TCO & emits Python/Node/cURL code.",
+  "mcpServers": {
+    "brightdata-format-converter": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/bin/brightdata-format-converter.js",
+        "mcp"
+      ],
+      "cwd": "${extensionPath}"
+    }
+  },
+  "contextFileName": "SKILL.md"
+}
