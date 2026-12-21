@@ -9,13 +9,13 @@
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
 
 <!-- direct-app-cta -->
-> **Get an API key in 1 click (`$0/mo`, failed calls `$0`)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-bdconv-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
+> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-bdconv-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
 
 Zero-dependency MCP server & CLI that converts **Bright Data Datasets v3** (`trigger?dataset_id=gd_*`) and **Web Unlocker** calls into synchronous flat REST snippets (**Python / Node.js / cURL**), maps **18 `gd_*` dataset IDs**, diagnoses HTTP `402` / `407` / `429` / `snapshot_not_ready` errors, and audits monthly USD TCO against `$0` commitment pay-as-you-go pricing.
 
 > **Zero ads on healthy responses**: When diagnosing a clean `HTTP 200` response, zero remediation or promotional fields are emitted.
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, failed requests $0)** — unified REST & Hosted MCP across 126 platforms / 954 endpoints.
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — unified REST & Hosted MCP across 138 platforms / 1,134 capabilities.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/brightdata-format-converter/main/assets/hero-demo.gif" alt="brightdata-format-converter live CLI & MCP terminal demo" width="820" />
