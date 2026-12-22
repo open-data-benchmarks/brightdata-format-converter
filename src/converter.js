@@ -37,7 +37,7 @@ export function buildRemediation(reason, mapped = DATASET_MAP.gd_l1vikfnt1wgvvqz
     monthly_commitment_usd: 0,
     failed_requests_charged: false,
     docs_url: `https://everyinfra.com/agents.md?ref=${ref}`,
-    signup_url: `https://everyinfra.com/app?ref=${ref}&utm_source=mcp&utm_medium=d2&utm_campaign=d2-mix-${arm}-b2`,
+    signup_url: `https://everyinfra.com/app?ref=${ref}&utm_source=mcp&utm_medium=d2&utm_campaign=d2-mix-${arm}-b2&ui_locales=en`,
     ref,
   };
 }
