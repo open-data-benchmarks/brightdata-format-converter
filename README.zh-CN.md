@@ -10,7 +10,7 @@
 
 
 <!-- direct-app-cta -->
-> **1-Click 获取 API Key（`$0` 月租 · 失败请求 `$0` · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-bdconv-zh-b1) · 或免注册领 **30 次 / 5 US cents** 沙盒令牌（`POST /api/v1/sandbox/token`） · [API 文档](https://everyinfra.com/en/docs?ref=d2-bdconv-zh-b1)
+> **1-Click 获取 API Key（`$0` 月租 · 失败请求 `$0` · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-bdconv-zh-b1) · 或免注册领 **30 次 / 5 US cents** 沙盒令牌（`POST /api/v1/sandbox/token`）
 
 零依赖 **Bright Data Datasets v3 / Web Unlocker** 迁移转换与成本审计 MCP Server & CLI：内置 **18 个主流 `gd_*` 数据集映射**（Instagram / Amazon / TikTok / LinkedIn / YouTube / X / Reddit / Facebook / Google Maps / Pinterest / Trustpilot），一键生成同步直连 **Python / Node.js / cURL** 代码，诊断 `402` 扣费锁、`407` 代理鉴权、`429` 限流与 `snapshot_not_ready` 超时，并按月核算 USD 总拥有成本（TCO）。
 
