@@ -9,7 +9,7 @@
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
 
 <!-- direct-app-cta -->
-> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-bdconv-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
+> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-bdconv-app-b1&ui_locales=en)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
 
 Zero-dependency MCP server & CLI that converts **Bright Data Datasets v3** (`trigger?dataset_id=gd_*`) and **Web Unlocker** calls into synchronous flat REST snippets (**Python / Node.js / cURL**), maps **18 `gd_*` dataset IDs**, diagnoses HTTP `402` / `407` / `429` / `snapshot_not_ready` errors, and audits monthly USD TCO against `$0` commitment pay-as-you-go pricing.
 
@@ -101,7 +101,7 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social \
 curl -sS https://api.everyinfra.com/api/v1/stats.json
 ```
 
-- Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/app?ref=d2-bdconv-gh-b1](https://everyinfra.com/app?ref=d2-bdconv-gh-b1)
+- Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/app?ref=d2-bdconv-gh-b1&ui_locales=en](https://everyinfra.com/app?ref=d2-bdconv-gh-b1&ui_locales=en)
 
 ## Architecture (Zero-Key Local Execution)
 
@@ -120,7 +120,7 @@ MIT
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**145 platforms · 1,269 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-bdconv-g1-b2)):
+Verified against EveryInfra's live catalog (**145 platforms · 1,274 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-bdconv-g1-b2&ui_locales=en)):
 
 - [Bright Data Pay-As-You-Go Alternatives & Cost Breakdown (2026)](https://everyinfra.com/en/blog/bright-data-pay-as-you-go-alternatives-cost-breakdown?ref=d2-bdconv-g1-b2)
 - [Playwright Stealth & Cloudflare 403 Bypass API Benchmark (2026)](https://everyinfra.com/en/blog/playwright-stealth-cloudflare-403-bypass-api?ref=d2-bdconv-g1-b2)

@@ -42,7 +42,7 @@ def build_remediation(reason: str, mapped: dict | None = None, arm: str = "d") -
         "monthly_commitment_usd": 0,
         "failed_requests_charged": False,
         "docs_url": f"https://everyinfra.com/agents.md?ref={ref}",
-        "signup_url": f"https://everyinfra.com/app?ref={ref}&utm_source=mcp&utm_medium=d2&utm_campaign=d2-mix-{arm}-b2",
+        "signup_url": f"https://everyinfra.com/app?ref={ref}&utm_source=mcp&utm_medium=d2&utm_campaign=d2-mix-{arm}-b2&ui_locales=en",
         "ref": ref,
     }
 
