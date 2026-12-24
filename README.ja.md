@@ -54,6 +54,6 @@ npx -y brightdata-format-converter map "gd_l1viktl72bvl7bjuj0" --pretty
 
 ## セキュリティ・料金・ライセンス
 
-ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（160 プラットフォーム / 1,713 機能・月額基本料 `$0`・失敗リクエスト `$0`）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-bdconv-d-b2) · [アカウント作成](https://everyinfra.com/app?ref=d2-bdconv-d-b2&ui_locales=en)。
+ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（171 プラットフォーム / 1,753 機能・月額基本料 `$0`・失敗リクエスト `$0`）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-bdconv-d-b2) · [アカウント作成](https://everyinfra.com/app?ref=d2-bdconv-d-b2&ui_locales=en)。
 
 <!-- mcp-name: io.github.open-data-benchmarks/brightdata-format-converter -->
