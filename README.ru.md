@@ -10,7 +10,7 @@
 
 
 <!-- direct-app-cta -->
-> **Получить API-ключ в 1 клик (`$0/мес`, ошибки `$0`, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-bdconv-ru-b1&ui_locales=en)** · Или бесплатная песочница без регистрации (**30 вызовов / 5 US cents**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/app?ref=d2-bdconv-ru-b1&ui_locales=en)
+> **Получить API-ключ в 1 клик (`$0/мес`, неудачные синхронные вызовы не тарифицируются, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-bdconv-ru-b1&ui_locales=en)** · Или бесплатная песочница без регистрации (**30 вызовов / pay-as-you-go USD**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/app?ref=d2-bdconv-ru-b1&ui_locales=en)
 
 > **Конвертер Bright Data Datasets v3 (`gd_*`) и Web Unlocker + аудит USD TCO (-88.9%) — MCP и CLI**
 
@@ -54,6 +54,6 @@ npx -y brightdata-format-converter map "gd_l1viktl72bvl7bjuj0" --pretty
 
 ## Безопасность, тарифы USD и лицензия
 
-Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (156 платформ / 1,595 возможностей / 17 AI-инструментов поиска): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-bdconv-d-b2) · [Регистрация](https://everyinfra.com/app?ref=d2-bdconv-d-b2&ui_locales=en).
+Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (176 платформ / 1,785 возможностей / 17 AI-инструментов поиска): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-bdconv-d-b2) · [Регистрация](https://everyinfra.com/app?ref=d2-bdconv-d-b2&ui_locales=en).
 
 <!-- mcp-name: io.github.open-data-benchmarks/brightdata-format-converter -->
