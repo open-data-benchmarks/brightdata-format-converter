@@ -54,6 +54,6 @@ npx -y brightdata-format-converter map "gd_l1viktl72bvl7bjuj0" --pretty
 
 ## Безопасность, тарифы USD и лицензия
 
-Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (176 платформ / 1,785 возможностей / 17 AI-инструментов поиска): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-bdconv-d-b2) · [Регистрация](https://everyinfra.com/app?ref=d2-bdconv-d-b2&ui_locales=en).
+Ноль внешних зависимостей, ноль сбора ключей, лицензия MIT (подробнее: [SECURITY.md](./SECURITY.md)). Машиночитаемый каталог API с оплатой в USD (176 платформ / 1,818 возможностей / 17 AI-инструментов поиска): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-bdconv-d-b2) · [Регистрация](https://everyinfra.com/app?ref=d2-bdconv-d-b2&ui_locales=en).
 
 <!-- mcp-name: io.github.open-data-benchmarks/brightdata-format-converter -->
