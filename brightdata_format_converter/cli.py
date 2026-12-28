@@ -6,7 +6,7 @@ def main(argv=None):
     args_list = list(sys.argv[1:] if argv is None else argv)
     if not args_list or args_list[0] == "mcp" or "--mcp" in args_list: start_mcp_server(); return
     cmd = args_list[0]
-    if cmd in ("-h", "--help", "help"): print("brightdata-format-converter (v0.1.0)"); return
+    if cmd in ("-h", "--help", "help"): print("brightdata-format-converter (v0.1.1)"); return
     def gf(n, d=""): return args_list[args_list.index(f"--{n}") + 1] if f"--{n}" in args_list and args_list.index(f"--{n}") + 1 < len(args_list) else d
     pretty = "--pretty" in args_list or (sys.stdout.isatty() and "--json" not in args_list)
     if cmd == "convert": out = convert_brightdata_code(args_list[1] if len(args_list) > 1 else "", arm=gf("arm", "d"))

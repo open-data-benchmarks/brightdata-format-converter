@@ -4,7 +4,7 @@ import { startMcpServer } from "../src/mcp.js";
 import { renderPretty } from "../src/pretty.js";
 const args = process.argv.slice(2); const cmd = args[0];
 if (!cmd || cmd === "mcp" || args.includes("--mcp")) startMcpServer();
-else if (cmd === "-h" || cmd === "--help" || cmd === "help") console.log("brightdata-format-converter (v0.1.0)\nUsage: brightdata-format-converter [mcp|convert|map|tco|diagnose]");
+else if (cmd === "-h" || cmd === "--help" || cmd === "help") console.log("brightdata-format-converter (v0.1.1)\nUsage: brightdata-format-converter [mcp|convert|map|tco|diagnose]");
 else {
   const f = (n, d = "") => { const i = args.indexOf(`--${n}`); return i !== -1 && args[i + 1] ? args[i + 1] : d; };
   const pretty = args.includes("--pretty") || (Boolean(process.stdout.isTTY) && !args.includes("--json"));

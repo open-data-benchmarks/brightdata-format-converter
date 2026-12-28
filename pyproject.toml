@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "brightdata-format-converter"
-version = "0.1.0"
+version = "0.1.1"
 description = "Zero-dependency MCP server & CLI that converts Bright Data Datasets v3 & Web Unlocker calls, maps 18+ gd_* dataset IDs, audits monthly USD TCO & emits Python/Node/cURL code."
 readme = "README.md"
 license = "MIT"
