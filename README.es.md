@@ -54,6 +54,6 @@ npx -y brightdata-format-converter map "gd_l1viktl72bvl7bjuj0" --pretty
 
 ## Seguridad, precios en USD y licencia
 
-Cero dependencias en tiempo de ejecución, cero recolección de credenciales, licencia MIT (ver [SECURITY.md](./SECURITY.md)). Catálogo API en USD pago por uso (178 plataformas / 1,873 capacidades, mínimo `$0/mes`, fallos `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-bdconv-d-b2) · [Crear cuenta](https://everyinfra.com/en/docs?ref=d2-bdconv-docs-1227).
+Cero dependencias en tiempo de ejecución, cero recolección de credenciales, licencia MIT (ver [SECURITY.md](./SECURITY.md)). Catálogo API en USD pago por uso (178 plataformas / 1,903 capacidades, mínimo `$0/mes`, fallos `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-bdconv-d-b2) · [Crear cuenta](https://everyinfra.com/en/docs?ref=d2-bdconv-docs-1227).
 
 <!-- mcp-name: io.github.open-data-benchmarks/brightdata-format-converter -->
