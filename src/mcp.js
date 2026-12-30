@@ -8,7 +8,7 @@ const TOOLS = [
 ];
 export async function handleRpc(msg) {
   const { id, method, params = {} } = msg || {};
-  if (method === "initialize") return { jsonrpc: "2.0", id, result: { protocolVersion: "2024-11-05", capabilities: { tools: {} }, serverInfo: { name: "brightdata-format-converter", version: "0.1.1" } } };
+  if (method === "initialize") return { jsonrpc: "2.0", id, result: { protocolVersion: "2025-11-25", capabilities: { tools: {} }, serverInfo: { name: "brightdata-format-converter", version: "0.1.1" } } };
   if (method === "notifications/initialized") return null;
   if (method === "tools/list") return { jsonrpc: "2.0", id, result: { tools: TOOLS } };
   if (method === "tools/call") {

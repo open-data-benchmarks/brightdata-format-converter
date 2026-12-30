@@ -3,7 +3,7 @@
 [![npm](https://img.shields.io/npm/v/brightdata-format-converter)](https://www.npmjs.com/package/brightdata-format-converter) [![PyPI](https://img.shields.io/pypi/v/brightdata-format-converter)](https://pypi.org/project/brightdata-format-converter/) [![CI](https://github.com/open-data-benchmarks/brightdata-format-converter/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/brightdata-format-converter/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- d2-top15-funnel-v2 -->
-**Pain → Fix:** `Bright Data Datasets v3 gd_* minimum spend & async polling lag` → **Convert `18` `gd_*` payloads locally to flat USD pay-as-you-go JSON (`183` platforms / `1,872` capabilities + `17` AI search tools, `$0/mo`)**.
+**Pain → Fix:** `Bright Data Datasets v3 gd_* minimum spend & async polling lag` → **Convert `18` `gd_*` payloads locally to flat USD pay-as-you-go JSON (`183` platforms / `1,873` capabilities + `17` AI search tools, `$0/mo`)**.
 
 ```bash
 npx -y brightdata-format-converter convert --dataset gd_l1viktl72bvl7bjuj0
@@ -117,7 +117,7 @@ MIT
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**183 platforms / 1,872 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/docs?ref=d2-bdconv-docs-1227)):
+Verified against EveryInfra's live catalog (**183 platforms / 1,873 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/docs?ref=d2-bdconv-docs-1227)):
 
 - [Bright Data Pay-As-You-Go Alternatives & Cost Breakdown (2026)](https://everyinfra.com/en/blog/bright-data-pay-as-you-go-alternatives-cost-breakdown?ref=d2-bdconv-g1-b2)
 - [Playwright Stealth & Cloudflare 403 Bypass API Benchmark (2026)](https://everyinfra.com/en/blog/playwright-stealth-cloudflare-403-bypass-api?ref=d2-bdconv-g1-b2)

@@ -8,7 +8,7 @@ TOOLS = [
 ]
 def handle_rpc(msg: dict):
     mid, method, params = msg.get("id"), msg.get("method"), msg.get("params") or {}
-    if method == "initialize": return {"jsonrpc": "2.0", "id": mid, "result": {"protocolVersion": "2024-11-05", "capabilities": {"tools": {}}, "serverInfo": {"name": "brightdata-format-converter", "version": "0.1.1"}}}
+    if method == "initialize": return {"jsonrpc": "2.0", "id": mid, "result": {"protocolVersion": "2025-11-25", "capabilities": {"tools": {}}, "serverInfo": {"name": "brightdata-format-converter", "version": "0.1.1"}}}
     if method == "notifications/initialized": return None
     if method == "tools/list": return {"jsonrpc": "2.0", "id": mid, "result": {"tools": TOOLS}}
     if method == "tools/call":
